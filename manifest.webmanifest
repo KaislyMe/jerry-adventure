@@ -1,0 +1,16 @@
+{
+  "name": "杰瑞大冒险 · 奶酪追逐战",
+  "short_name": "杰瑞大冒险",
+  "lang": "zh-CN",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "theme_color": "#126669",
+  "background_color": "#126669",
+  "icons": [
+    { "src": "icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}
